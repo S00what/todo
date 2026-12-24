@@ -1,0 +1,20 @@
+@use "./variables.scss" as *;
+
+@mixin text($size, $color, $weight: 400) {
+  font-family: $MainFont;
+  font-weight: $weight;
+  font-size: $size;
+  color: $color;
+}
+
+@mixin media($size) {
+  @media screen and (max-width:#{$size}px) {
+    @content;
+  }
+}
+
+@mixin dflex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
